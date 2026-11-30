@@ -43,17 +43,13 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Markdown                 1 hr 41 mins        ███████████████████████░░   91.10 % 
-Go                       5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.21 % 
-JavaScript               2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.57 % 
-SQL                      1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.05 % 
-HTML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
+Markdown                 1 hr 36 mins        █████████████████████████   100.00 % 
 
 🔥 Editors: 
-Zed                      1 hr 51 mins        █████████████████████████   100.00 % 
+Zed                      1 hr 36 mins        █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  1 hr 51 mins        █████████████████████████   100.00 % 
+Windows                  1 hr 36 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -79,5 +75,5 @@ ANTLR                    1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Guaderxx/Guaderxx/main/assets/bar_graph.png)
 
 
- Last Updated on 28/11/2026 23:51:30 UTC
+ Last Updated on 30/11/2026 00:35:41 UTC
 <!--END_SECTION:waka-->
