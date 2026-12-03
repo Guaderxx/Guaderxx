@@ -23,19 +23,19 @@
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-22%20hrs%2038%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-21-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-19-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 418.8 kB Used in GitHub's Storage 
+> 📦 418.2 kB Used in GitHub's Storage 
  > 
-> 🏆 65 Contributions in the Year 2026
+> 🏆 66 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
 > 📜 45 Public Repositories 
  > 
-> 🔑 20 Private Repositories 
+> 🔑 19 Private Repositories 
  > 
 📊 **This Week I Spent My Time On** 
 
@@ -43,13 +43,18 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-No Activity Tracked This Week
+Markdown                 33 mins             ██████████████░░░░░░░░░░░   57.26 % 
+jsonc                    14 mins             ██████░░░░░░░░░░░░░░░░░░░   25.59 % 
+JavaScript               7 mins              ███░░░░░░░░░░░░░░░░░░░░░░   13.14 % 
+JSON                     1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   02.62 % 
+CSS                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.38 % 
 
 🔥 Editors: 
-No Activity Tracked This Week
+Zed                      56 mins             ████████████████████████░   96.92 % 
+Unknown Editor           1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   03.08 % 
 
 💻 Operating System: 
-No Activity Tracked This Week
+WSL                      57 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -61,11 +66,11 @@ No AI Coding Activity Tracked This Week
 **I Mostly Code in Go** 
 
 ```text
-Go                       17 repos            ████████████░░░░░░░░░░░░░   50.00 % 
-JavaScript               6 repos             ████░░░░░░░░░░░░░░░░░░░░░   17.65 % 
-HTML                     3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   08.82 % 
-Rust                     2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.88 % 
-ANTLR                    1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.94 % 
+Go                       17 repos            █████████████░░░░░░░░░░░░   51.52 % 
+JavaScript               5 repos             ████░░░░░░░░░░░░░░░░░░░░░   15.15 % 
+HTML                     3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.09 % 
+Rust                     2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.06 % 
+ANTLR                    1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   03.03 % 
 ```
 
 
@@ -75,5 +80,5 @@ ANTLR                    1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Guaderxx/Guaderxx/main/assets/bar_graph.png)
 
 
- Last Updated on 02/12/2026 15:12:57 UTC
+ Last Updated on 03/12/2026 19:47:14 UTC
 <!--END_SECTION:waka-->
