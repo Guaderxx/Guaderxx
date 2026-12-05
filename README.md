@@ -19,7 +19,7 @@
 </div>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C277%20hrs%2040%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C278%20hrs%2038%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-22%20hrs%2038%20mins-blue?style=flat)
 
@@ -27,7 +27,7 @@
 
 **🐱 My GitHub Data** 
 
-> 📦 418.2 kB Used in GitHub's Storage 
+> 📦 418.3 kB Used in GitHub's Storage 
  > 
 > 🏆 66 Contributions in the Year 2026
  > 
@@ -80,5 +80,5 @@ ANTLR                    1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Guaderxx/Guaderxx/main/assets/bar_graph.png)
 
 
- Last Updated on 03/12/2026 19:47:14 UTC
+ Last Updated on 05/12/2026 01:09:34 UTC
 <!--END_SECTION:waka-->
