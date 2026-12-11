@@ -43,19 +43,14 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Markdown                 1 hr 5 mins         ██████████████████░░░░░░░   70.38 % 
-jsonc                    14 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.94 % 
-JavaScript               7 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.19 % 
-Lua                      2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.00 % 
-JSON                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.63 % 
+Markdown                 32 mins             ███████████████████████░░   92.05 % 
+Lua                      2 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.95 % 
 
 🔥 Editors: 
-Zed                      1 hr 31 mins        █████████████████████████   98.08 % 
-Unknown Editor           1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.92 % 
+Zed                      35 mins             █████████████████████████   100.00 % 
 
 💻 Operating System: 
-WSL                      57 mins             ████████████████░░░░░░░░░   62.30 % 
-Windows                  35 mins             █████████░░░░░░░░░░░░░░░░   37.70 % 
+Windows                  35 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -81,5 +76,5 @@ Lua                      1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Guaderxx/Guaderxx/main/assets/bar_graph.png)
 
 
- Last Updated on 10/12/2026 07:47:17 UTC
+ Last Updated on 11/12/2026 09:19:42 UTC
 <!--END_SECTION:waka-->
