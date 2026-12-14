@@ -43,14 +43,13 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Markdown                 32 mins             ███████████████████████░░   92.05 % 
-Lua                      2 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.95 % 
+Markdown                 2 mins              █████████████████████████   100.00 % 
 
 🔥 Editors: 
-Zed                      35 mins             █████████████████████████   100.00 % 
+Zed                      2 mins              █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  35 mins             █████████████████████████   100.00 % 
+Windows                  2 mins              █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -76,5 +75,5 @@ Lua                      1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Guaderxx/Guaderxx/main/assets/bar_graph.png)
 
 
- Last Updated on 13/12/2026 07:39:12 UTC
+ Last Updated on 14/12/2026 08:05:43 UTC
 <!--END_SECTION:waka-->
