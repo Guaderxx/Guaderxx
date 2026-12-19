@@ -27,7 +27,7 @@
 
 **🐱 My GitHub Data** 
 
-> 📦 419.0 kB Used in GitHub's Storage 
+> 📦 418.9 kB Used in GitHub's Storage 
  > 
 > 🏆 74 Contributions in the Year 2026
  > 
@@ -75,5 +75,5 @@ Lua                      1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Guaderxx/Guaderxx/main/assets/bar_graph.png)
 
 
- Last Updated on 18/12/2026 22:16:28 UTC
+ Last Updated on 19/12/2026 21:33:42 UTC
 <!--END_SECTION:waka-->
